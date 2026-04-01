@@ -92,7 +92,7 @@ Custom utility functions built on top of libc.
 ## 🛠️ Usage
 
 ### Clone the repository
-git clone https://github.com/wangunuxu/libft.git
+git clone git@github.com:wangunuxe/Libft.git
 cd libft
 
 ### Compile the library
